@@ -1,40 +1,43 @@
 import React from 'react';
-import { View, Text, StyleSheet } from 'react-native';
+
+import { NavigationContainer }
+  from '@react-navigation/native';
+
+import { createNativeStackNavigator }
+  from '@react-navigation/native-stack';
+
+import SplashScreen
+  from './src/screens/Splash/SplashScreen';
+
+import LoginScreen
+  from './src/screens/Login/LoginScreen';
+
+const Stack = createNativeStackNavigator();
 
 export default function App() {
+
   return (
-    <View style={styles.container}>
-      <Text style={styles.title}>JASWA FITNESS GYM</Text>
-      <Text style={styles.subtitle}>
-        Gym Management System
-      </Text>
-      <Text style={styles.welcome}>
-        Welcome to JASWA FITNESS GYM!
-      </Text>
-    </View>
+    <NavigationContainer>
+
+      <Stack.Navigator
+        initialRouteName="Splash"
+        screenOptions={{
+          headerShown: false,
+        }}
+      >
+
+        <Stack.Screen
+          name="Splash"
+          component={SplashScreen}
+        />
+
+        <Stack.Screen
+          name="Login"
+          component={LoginScreen}
+        />
+
+      </Stack.Navigator>
+
+    </NavigationContainer>
   );
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#121212',
-    justifyContent: 'center',
-    alignItems: 'center',
-  },
-  title: {
-    color: '#F97316',
-    fontSize: 32,
-    fontWeight: 'bold',
-  },
-  subtitle: {
-    color: '#FFFFFF',
-    fontSize: 16,
-    marginTop: 20,
-  },
-  welcome: {
-    color: '#FFFFFF',
-    padding: 20,
-    fontSize: 18,
-  }
-});
