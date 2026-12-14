@@ -13,7 +13,7 @@ const styles = StyleSheet.create({
   backgroundColor: COLORS.background,
 },
 
- scrollContainer: {
+ scrollContainer: { 
   flexGrow: 1,
   justifyContent: 'center',
 },

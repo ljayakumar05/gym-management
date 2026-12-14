@@ -3,7 +3,7 @@ import {
   View,
   Text,
   Image,
-  TextInput,
+  TextInput, 
   TouchableOpacity,
   Alert,
   KeyboardAvoidingView,
@@ -14,10 +14,21 @@ import {
 import styles from './Login.styles';
 import COLORS from '../../constants/colors';
 
-export default function LoginScreen() {
+export default function LoginScreen({ navigation }) {
 
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
+
+  const handleLogin = () => {
+
+  if (email.trim() === '' || password.trim() === '') {
+    Alert.alert('Error', 'Please enter email and password');
+    return;
+  }
+
+  navigation.replace('Dashboard');
+
+};
 
   return (
     <KeyboardAvoidingView
@@ -29,7 +40,7 @@ export default function LoginScreen() {
       keyboardShouldPersistTaps="handled"
       showsVerticalScrollIndicator={false}
     >
-
+ 
       <View style={styles.container}>
 
       <Image
@@ -74,12 +85,12 @@ export default function LoginScreen() {
       />
 
       <TouchableOpacity
-        style={styles.button}
-        onPress={() => Alert.alert('Login button clicked')}
+      style={styles.button}
+      onPress={handleLogin}
       >
-        <Text style={styles.buttonText}>
-          Login
-        </Text>
+      <Text style={styles.buttonText}>
+      Login
+      </Text>
       </TouchableOpacity>
 
     </View>
