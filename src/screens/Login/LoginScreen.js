@@ -2,9 +2,13 @@
 import {
   View,
   Text,
+  Image,
   TextInput,
   TouchableOpacity,
   Alert,
+  KeyboardAvoidingView,
+  ScrollView,
+  Platform,
 } from 'react-native';
 
 import styles from './Login.styles';
@@ -16,7 +20,23 @@ export default function LoginScreen() {
   const [password, setPassword] = useState('');
 
   return (
-    <View style={styles.container}>
+    <KeyboardAvoidingView
+    style={styles.keyboardContainer}
+    behavior={Platform.OS === 'ios' ? 'padding' : 'height'}
+    >
+    <ScrollView
+      contentContainerStyle={styles.scrollContainer}
+      keyboardShouldPersistTaps="handled"
+      showsVerticalScrollIndicator={false}
+    >
+
+      <View style={styles.container}>
+
+      <Image
+        source={require('../../../assets/logo-jk.png')}
+        style={styles.loginLogo}
+        resizeMode="contain"
+        />
 
       <Text style={styles.title}>
         Welcome Back
@@ -63,5 +83,8 @@ export default function LoginScreen() {
       </TouchableOpacity>
 
     </View>
-  );
+
+    </ScrollView>
+  </KeyboardAvoidingView>
+);
 }

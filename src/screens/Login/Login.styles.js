@@ -4,10 +4,25 @@ import COLORS from '../../constants/colors';
 const styles = StyleSheet.create({
 
   container: {
-    flex: 1,
-    backgroundColor: COLORS.background,
-    justifyContent: 'center',
-    paddingHorizontal: 25,
+  paddingHorizontal: 25,
+  paddingVertical: 20,
+},
+
+  keyboardContainer: {
+  flex: 1,
+  backgroundColor: COLORS.background,
+},
+
+ scrollContainer: {
+  flexGrow: 1,
+  justifyContent: 'center',
+},
+
+  loginLogo: {
+    width: 150,
+    height: 150,
+    alignSelf: 'center',
+    marginBottom: 10,
   },
 
   title: {
@@ -40,7 +55,7 @@ const styles = StyleSheet.create({
     color: COLORS.white,
     fontSize: 16,
     marginBottom: 20,
-  },
+  }, 
 
   button: {
     backgroundColor: COLORS.primary,
@@ -55,7 +70,6 @@ const styles = StyleSheet.create({
     fontSize: 16,
     fontWeight: 'bold',
   },
-
 });
 
 export default styles;

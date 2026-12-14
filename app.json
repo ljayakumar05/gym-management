@@ -10,11 +10,12 @@
       "supportsTablet": true
     },
     "android": { 
+      "softwareKeyboardLayoutMode": "resize",
       "adaptiveIcon": {
         "backgroundColor": "#121212",
         "foregroundImage": "./assets/logo-jk.png",
         "backgroundImage": "./assets/android-icon-background.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
+        "monochromeImage": "./assets/android-icon-monochrome.png",
       }
     },
     "web": {

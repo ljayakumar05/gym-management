@@ -36,7 +36,7 @@ export default function SplashScreen({ navigation }) {
         />
 
         <Text style={styles.title}>
-          FITNESS GYM
+          JASWA FITNESS GYM
         </Text>
 
         <Text style={styles.subtitle}>

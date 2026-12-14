@@ -15,26 +15,30 @@ const styles = StyleSheet.create({
   },
 
   logo: {
-    width: 120,
-    height: 120,
+    width: 170,
+    height: 170,
     marginBottom: 20,
+    marginTop: 30,
   },
 
   title: {
-    fontSize: 32,
+    fontSize: 28,
     fontWeight: 'bold',
     color: COLORS.white,
     letterSpacing: 2,
+    paddingTop: 10,
   },
 
   subtitle: {
-    fontSize: 16,
+    fontSize: 18,
     color: COLORS.textSecondary,
-    marginTop: 8,
+    marginTop: 10,
+    paddingTop: 5,
   },
 
   loader: {
     marginTop: 40,
+    paddingTop: 10,
   },
 
   version: {
