@@ -7,11 +7,12 @@ export default function DashboardScreen() {
     <View style={styles.container}>
 
       <Text style={styles.title}>
-        Welcome, Admin!
+        Welcome, Admin! JAI 
       </Text>
 
       <Text style={styles.subtitle}>
-        JASWA FITNESS GYM
+        JASWA FITNESS GYM <br />
+        Thirunindravur, Chennai - 602024
       </Text>
 
     </View>
