@@ -1,25 +1,27 @@
 import { StyleSheet } from 'react-native';
-import COLORS from '../../constants/colors';
 
 const styles = StyleSheet.create({
 
   container: {
     flex: 1,
-    backgroundColor: COLORS.background,
-    justifyContent: 'center',
-    alignItems: 'center',
+    backgroundColor: '#121212',
+  },
+
+  content: {
+    padding: 16,
+    flexGrow: 1,
   },
 
   title: {
-    fontSize: 28,
+    fontSize: 26,
     fontWeight: 'bold',
-    color: COLORS.white,
+    color: '#FFFFFF',
   },
 
   subtitle: {
     fontSize: 16,
-    color: COLORS.primary,
-    marginTop: 10,
+    color: '#A1A1AA',
+    marginTop: 5,
   },
 
 });
