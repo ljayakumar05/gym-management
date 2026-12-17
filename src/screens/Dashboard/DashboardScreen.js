@@ -2,14 +2,14 @@ import React from 'react';
 import { View, Text, ScrollView } from 'react-native';
 
 import Header from '../../components/Header/Header';
-// import WelcomeBanner from '../../components/WelcomeBanner/WelcomeBanner';
+import WelcomeBanner from '../../components/WelcomeBanner/WelcomeBanner';
 
 import styles from './Dashboard.styles';
 
 export default function DashboardScreen() {
   return (
     <View style={styles.container}>
-
+ 
       <Header />
 
       <ScrollView
@@ -17,13 +17,15 @@ export default function DashboardScreen() {
         contentContainerStyle={styles.content}
       >
 
-         <Text style={styles.title}>
-          Welcome, Admin!
+         {/* <Text style={styles.title}>
+          Welcome, Admin! 
          </Text>
 
        <Text style={styles.subtitle}>
           Here's your gym overview today.
-       </Text>
+       </Text> */}
+
+       <WelcomeBanner />
 
         {/* <WelcomeBanner /> */}
 

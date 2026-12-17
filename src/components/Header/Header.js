@@ -19,7 +19,7 @@ export default function Header() {
 
         {/* Gym Logo */}
         <Image
-          source={require('../../../assets/logo.png')}
+          source={require('../../../assets/logo-jk.png')}
           style={styles.logo}
         />
 

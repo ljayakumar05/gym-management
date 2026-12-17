@@ -7,10 +7,10 @@ const styles = StyleSheet.create({
     backgroundColor: '#121212',
   },
 
-  content: {
-    padding: 16,
-    flexGrow: 1,
-  },
+//   content: {
+//     padding: 16,
+//     flexGrow: 1,
+//   },
 
   title: {
     fontSize: 26,
