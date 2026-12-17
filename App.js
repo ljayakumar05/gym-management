@@ -10,6 +10,8 @@ import LoginScreen from './src/screens/Login/LoginScreen';
 
 import DashboardScreen from './src/screens/Dashboard/DashboardScreen';
 
+import BottomTabNavigator from './src/navigation/BottomTabNavigator';
+
 const Stack = createNativeStackNavigator();
 
 export default function App() {
@@ -18,31 +20,31 @@ export default function App() {
     <NavigationContainer>
 
     <Stack.Navigator
-    initialRouteName="Splash"
-    screenOptions={{
-    headerShown: false, 
+  initialRouteName="Splash"
+  screenOptions={{
+    headerShown: false,
     contentStyle: {
       backgroundColor: '#121212',
     },
   }}
 >
 
-        <Stack.Screen
-          name="Splash"
-          component={SplashScreen}
-        />
+  <Stack.Screen
+    name="Splash"
+    component={SplashScreen}
+  />
 
-        <Stack.Screen
-          name="Login"
-          component={LoginScreen}
-        />
+  <Stack.Screen
+    name="Login"
+    component={LoginScreen}
+  />
 
-        <Stack.Screen
-          name="Dashboard"
-          component={DashboardScreen}
-        />
+  <Stack.Screen
+    name="MainTabs"
+    component={BottomTabNavigator}
+  />
 
-      </Stack.Navigator>
+</Stack.Navigator>
 
     </NavigationContainer>
   );
