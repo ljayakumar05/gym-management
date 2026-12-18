@@ -8,7 +8,7 @@
      alignItems: 'center',
      justifyContent: 'space-between',
      backgroundColor: '#121212',
-     paddingHorizontal: 26,
+     paddingHorizontal: 36,
      paddingVertical: 12,
      marginTop: 5,
      borderBottomWidth: 1,

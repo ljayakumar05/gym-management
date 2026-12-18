@@ -39,11 +39,18 @@ export default function WelcomeBanner() {
           </Text>  
         </View>
 
+        {/* Notification Button */}
+      <TouchableOpacity
+        style={styles.notificationButton}
+        onPress={() => Alert.alert('Welcome to Jaswa Fitness Gym!')}
+      >
            {/* Gym Logo */}
         <Image
-          source={require('../../../assets/logo.png')}
+          source={require('../../../assets/gym-image.png')}
           style={styles.logo}
         /> 
+
+        </TouchableOpacity>
       </View>
 
     </View>
