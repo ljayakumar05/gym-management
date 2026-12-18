@@ -4,12 +4,12 @@ import { Ionicons } from '@expo/vector-icons';
 
 import styles from './StatCard.styles';
 
-export default function StatCard({
+export default function StatCard({ 
   title,
   value,
   icon,
   color,
-}) {
+}) { 
   return (
     <View style={styles.card}>
 

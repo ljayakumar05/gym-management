@@ -12,7 +12,7 @@ import {
 } from 'react-native';
 
 import styles from './Login.styles';
-import COLORS from '../../constants/colors';
+import COLORS from '../../constants/colors'; 
 
 export default function LoginScreen({ navigation }) {
 

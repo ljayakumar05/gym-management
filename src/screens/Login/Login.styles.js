@@ -8,7 +8,7 @@ const styles = StyleSheet.create({
   paddingVertical: 20,
 },
 
-  keyboardContainer: {
+  keyboardContainer: { 
   flex: 1,
   backgroundColor: COLORS.background,
 },
